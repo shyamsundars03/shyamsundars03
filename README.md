@@ -91,26 +91,44 @@ I build scalable full-stack web applications with clean architecture, efficient 
 <tr>
 <td>
 
-**Backend & APIs**
-- REST API Development
-- MongoDB Aggregation
-- SQL
+Frontend Development
 
-**Auth & Security**
-- JWT
-- Google OAuth
-- Role-Based Access Control (RBAC)
+- React.js
+- Next.js
+- Responsive UI Development
+- Redux Toolkit
+- Tailwind CSS
+
+Backend Development
+
+- Node.js
+- Express.js
+- NestJS
+- REST API Development
+- Middleware & Error Handling
 
 </td>
 <td>
 
-**Engineering Fundamentals**
+Databases
+
+- MongoDB
+- MongoDB Aggregation
+- SQL
+- Mongoose
+
+Authentication & Security
+
+- JWT Authentication
+- Google OAuth
+- Role-Based Access Control (RBAC)
+- Input Validation
+
+Engineering Fundamentals
+
 - Data Structures & Algorithms
 - Object-Oriented Programming
-- TypeScript
-
-**Frontend & Workflow**
-- Responsive UI Development
+- SOLID Principles
 - Git & GitHub
 
 </td>
